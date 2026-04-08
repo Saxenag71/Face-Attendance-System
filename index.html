@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="card">
+    <input id="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+
+    <button type="button" onclick="login()">Login</button>
+
+    <p style="margin-top:15px;">
+        <a href="#" onclick="showRegister()">Register</a>
+    </p>
+</div>
+
+<div class="card" id="registerBox" style="display:none;">
+    <h3>Register</h3>
+    <input id="regName" placeholder="Name">
+    <input id="regEmail" placeholder="Email">
+    <input id="regPassword" type="password">
+
+    <button type="button" onclick="registerUser()">Register</button>
+</div>
+
+<script src="/static/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family: "Segoe UI", sans-serif;
+}
+
+body{
+ height:100vh;
+ background: linear-gradient(135deg,#667eea,#764ba2);
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ color:white;
+}
+
+/* CARD */
+.card{
+ background: rgba(255,255,255,0.18);
+ backdrop-filter: blur(12px);
+ padding:35px;
+ border-radius:18px;
+ width:380px;          /* 🔥 increased size */
+ text-align:center;
+ box-shadow:0 25px 45px rgba(0,0,0,0.35);
+ animation: slide 0.8s ease;
+}
+
+@keyframes slide{
+ from{transform:translateY(60px);opacity:0}
+ to{transform:translateY(0);opacity:1}
+}
+
+h1{
+ margin-bottom:25px;
+}
+
+/* INPUT */
+input{
+ width:100%;
+ padding:13px;
+ margin:12px 0;
+ border:none;
+ border-radius:10px;
+ outline:none;
+ font-size:16px;
+}
+
+/* BUTTON */
+button{
+ width:100%;
+ padding:14px;
+ margin-top:12px;     /* 🔥 gap between buttons */
+ background:#00eaff;
+ border:none;
+ border-radius:10px;
+ font-size:18px;
+ font-weight:bold;
+ cursor:pointer;
+ transition:0.3s;
+}
+
+button:hover{
+ background:#00c6ff;
+ transform:scale(1.05);
+}
+
+/* DASHBOARD */
+.dashboard{
+ display:flex;
+ flex-direction:column;
+ gap:18px;           /* 🔥 extra spacing */
+}
+
+.dashboard button{
+ background:#ffb347;
+}
+
+.dashboard button:hover{
+ background:#ffcc33;
+}

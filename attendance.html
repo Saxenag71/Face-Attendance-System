@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<h1 id="result"></h1>
+
+<script>
+fetch("/scan_face")
+.then(r=>r.json())
+.then(d=>{
+ document.getElementById("result").innerText =
+ d.status + " at " + d.time;
+});
+</script>
+
+</body>
+</html>
